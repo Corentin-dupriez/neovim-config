@@ -1,0 +1,18 @@
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+# Lazy / Neovim cache
+lazy-lock.json
+*.log
+.cache/
+.session/
+swap/
+shada/
+
+# OS
+.DS_Store
